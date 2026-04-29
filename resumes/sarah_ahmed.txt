@@ -1,0 +1,14 @@
+Sarah Ahmed
+Data Analyst
+
+Summary:
+Data analyst with strong skills in Excel, Python, and dashboard reporting.
+
+Skills:
+Python, Pandas, Excel, Power BI, SQL
+
+Experience:
+Created reports and dashboards for business teams using sales and customer data.
+
+Education:
+M.Sc. in Data Science

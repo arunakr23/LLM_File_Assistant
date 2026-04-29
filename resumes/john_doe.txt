@@ -1,0 +1,14 @@
+John Doe
+Software Engineer
+
+Summary:
+Python developer with experience in automation, APIs, and data processing.
+
+Skills:
+Python, Flask, SQL, Git, REST APIs
+
+Experience:
+Built internal tools to automate repetitive tasks and improved team productivity.
+
+Education:
+B.Tech in Computer Science

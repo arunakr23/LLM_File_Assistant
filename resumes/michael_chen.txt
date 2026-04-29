@@ -1,0 +1,14 @@
+Michael Chen
+Frontend Developer
+
+Summary:
+Frontend developer focused on building responsive user interfaces.
+
+Skills:
+JavaScript, HTML, CSS, React, TypeScript
+
+Experience:
+Developed web applications and collaborated with designers and backend engineers.
+
+Education:
+B.S. in Information Technology

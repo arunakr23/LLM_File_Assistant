@@ -1,0 +1,14 @@
+Daniel Wilson
+Machine Learning Intern
+
+Summary:
+Student interested in machine learning, Python, and model experimentation.
+
+Skills:
+Python, Scikit-learn, NumPy, TensorFlow, Git
+
+Experience:
+Completed small ML projects including classification and text analysis.
+
+Education:
+B.S. in Computer Engineering
